@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="styles.css">
+    <title>Quiz de Segurança</title>
+</head>
+<body>
+    <main class="container">
+        <div id="start-screen">
+            <h1>Quiz de Segurança Digital</h1>
+            <p>Insira seu nome para ser usado no seu certificado.</p>
+            <div class="input-box">
+                <input placeholder="Seu Nome Completo" type="text" id="participant-name" required>
+                <i class="bx bxs-user-detail"></i>
+            </div>
+            <button id="start-quiz-btn" class="login">Iniciar Quiz</button>
+        </div>
+
+        <div id="quiz-container" style="display:none;">
+            <h2>Pontuação: <span id="score-display">0</span>/<span id="total-questions"></span></h2>
+            <div id="question-area">
+                </div>
+            <button id="submit-quiz-btn" class="login">Finalizar e Verificar</button>
+        </div>
+
+        <div id="result-container" style="display:none;">
+            <h2>Resultados</h2>
+            <p id="final-message"></p>
+            <div id="certificate-area" style="display:none;">
+                <div id="certificate-box">
+                    <h3>Certificado de Conclusão</h3>
+                    <p>Concedido a:</p>
+                    <p class="cert-name" id="cert-participant-name"></p>
+                    <p>Pela conclusão bem-sucedida do Quiz de Segurança Digital, alcançando uma pontuação de</p>
+                    <p class="cert-score" id="cert-score-percentage"></p>
+                    <small>Emissão: <span id="cert-date"></span></small>
+                </div>
+                <button onclick="window.print()" class="login" style="margin-top: 20px;">Imprimir Certificado 🖨️</button>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
